@@ -1,9 +1,9 @@
 cask "jangseung" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.6.0"
-  sha256 arm:   "758bd0140852893c08ec0744a8f6428abe9dca1e1907f9bd3c7ce0b3c3fc6aa3",
-         intel: "3a874cf47362c33de90625331f64d562fea79702331fa74f59f31595e04e747c"
+  version "0.7.0"
+  sha256 arm:   "c260e64ecb06525381545e053cb3d16ed4e2a195f026526a0454961bfe7d5019",
+         intel: "988ef68e5d5d379279b7ba1840ac61993892f76c5484f954085d6ccd09561d94"
 
   url "https://github.com/ai-workkit/jangseung/releases/download/v#{version}/jangseung-#{version}-darwin-#{arch}.tar.gz"
   name "jangseung"
